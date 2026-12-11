@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ZyanMicky/session-expired-src/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ZyanMicky/session-expired-src/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A program that writes exactly one line to `/output/entry.txt` — the "your session has expired, please log in again" notice, rewritten as funny and as painful as possible: "Your session expired twenty minutes ago. We let you keep typing — it seemed cruel to interrupt. Log in to see what we kept. (Nothing.)"
+A program that writes exactly one line to `/output/entry.txt` — the "your session has expired, please log in again" notice, rewritten as funny and as painful as possible: "You checked 'Remember me.' We didn't. Session expired, draft deleted. Log in again, stranger."
 
 ## Run it
 
